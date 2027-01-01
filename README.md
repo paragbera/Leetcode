@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/paragbera/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/paragbera/Leetcode/tree/master/0162-find-peak-element) |
+| [0278-first-bad-version](https://github.com/paragbera/Leetcode/tree/master/0278-first-bad-version) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/paragbera/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Sorting
 |  |
@@ -82,4 +83,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/paragbera/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/paragbera/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
